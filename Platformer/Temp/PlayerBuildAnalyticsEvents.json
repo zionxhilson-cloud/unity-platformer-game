@@ -1,0 +1,18 @@
+{
+  "player_build_data": [
+    {
+      "type": "playerBuildTimingData",
+      "msg": {
+        "build_event_id": "e2aefee03dcffd442aaf380240fd7eed",
+        "build_player": 10688,
+        "preprocess_player": 32,
+        "produce_player_script_assemblies": 790,
+        "build_scripts_dlls": 944,
+        "writing_asset_files": 1242,
+        "postprocess_built_player": 4494,
+        "node_summary_table": []
+      },
+      "version": 1
+    }
+  ]
+}
